@@ -187,7 +187,7 @@ async def search_awards(ctx, acronym: str):
 
 async def main():
     await start_server()
-    token = os.environ.get("MTU2NzU4OTgwNDUwMDE5MzQ1Mg.GSDYMT.98jhRdBVHd6FUqqleW_NHyRNRpTHTicJPSvTtw")
+    token = os.environ.get("DISCORD TOKEN")
     if not token:
         raise ValueError("DISCORD_TOKEN environment variable not set")
     await bot.start(token)
