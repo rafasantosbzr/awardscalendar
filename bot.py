@@ -98,7 +98,6 @@ awards_data = [
     {"date": "Jan 28", "event": "Association of Motion Picture Sound Feature Film Winner (AMPS)"},
     {"date": "Jan 29", "event": "Directors Guild of America Winner Voting Ends (DGA)"},
     {"date": "Jan 30", "event": "Directors Guild of America Winners (DGA)"},
-
     {"date": "Feb 04", "event": "Society of Composers and Lyricists Winners (SCL)"},
     {"date": "Feb 06", "event": "American Cinema Editors Eddie Winners (ACE)"},
     {"date": "Feb 06", "event": "British Society of Cinematographers Winners (BSC)"},
