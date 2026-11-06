@@ -1,13 +1,10 @@
-import os
 import discord
 from discord.ext import commands
-import asyncio
 import datetime
-from keep_alive import start_server
 
 # The Complete 2026-2027 Awards Season Calendar
 awards_data = [
-    {"date": "Nov 08", "event": "Critics Choice Documentary Award Winners (CCDA)"},
+    {"date": "Nov 08", "event": "Critics Choice Documentary Award Winners (CCDA) - 7pm ET"},
     {"date": "Nov 12", "event": "Cinema Eye Honors Feature Nominations (CEHA)"},
     {"date": "Nov 14", "event": "European Film Award Nominations (EFA)"},
     {"date": "Nov 15", "event": "Governors Awards (AMPAS)"},
@@ -18,21 +15,21 @@ awards_data = [
     {"date": "Nov 30", "event": "Gotham Award Winners (GOTHAM)"},
     {"date": "Dec 01", "event": "New York Film Critics Circle Winners (NYFCC)"},
     {"date": "Dec 02", "event": "National Board of Review Winners (NBR)"},
-    {"date": "Dec 02", "event": "Independent Spirit Award Nominations (SPIRIT)"},
+    {"date": "Dec 02", "event": "Independent Spirit Award Nominations (SPIRIT) - 10am ET"},
     {"date": "Dec 04", "event": "International Documentary Association Winners (IDA)"},
     {"date": "Dec 04", "event": "Critics Choice Award Nominations (CCA)"},
     {"date": "Dec 04", "event": "BAFTA Longlist Voting Begins (BAFTA)"},
     {"date": "Dec 04", "event": "Golden Globe Film Nomination Voting Ends (GG)"},
     {"date": "Dec 06", "event": "British Independent Film Award Winners (BIFA)"},
     {"date": "Dec 06", "event": "Los Angeles Film Critics Association Winners (LAFCA)"},
-    {"date": "Dec 07", "event": "Golden Globe Nominations (GG)"},
-    {"date": "Dec 07", "event": "Oscar Shortlist Voting Begins – 12pm ET (AMPAS)"},
+    {"date": "Dec 07", "event": "Golden Globe Nominations (GG) - 5am ET"},
+    {"date": "Dec 07", "event": "Oscar Shortlist Voting Begins (AMPAS) – 12pm ET"},
     {"date": "Dec 07", "event": "African American Film Critics Association Award Winners (AAFCA)"},
     {"date": "Dec 07", "event": "Seattle Film Critics Society Nominations (SFCS)"},
     {"date": "Dec 08", "event": "Producers Guild of America Documentary Nominations (PGA)"},
     {"date": "Dec 08", "event": "Chicago Film Critics Association Nominations (CFCA)"},
     {"date": "Dec 10", "event": "Chicago Film Critics Association Winners (CFCA)"},
-    {"date": "Dec 11", "event": "Oscar Shortlist Voting Ends – 8pm ET (AMPAS)"},
+    {"date": "Dec 11", "event": "Oscar Shortlist Voting Ends (AMPAS) – 8pm ET"},
     {"date": "Dec 13", "event": "San Francisco Bay Area Film Critics Circle Award Winners (SFBAFCC)"},
     {"date": "Dec 14", "event": "Seattle Film Critics Society Winners (SFCS)"},
     {"date": "Dec 14", "event": "Actor Award Nomination Voting Begins (ACTOR)"},
@@ -52,7 +49,7 @@ awards_data = [
     {"date": "Dec 30", "event": "Writers Guild of America Nomination Voting Ends (WGA)"},
     {"date": "Jan 02", "event": "Golden Globe Winner Voting Ends (GG)"},
     {"date": "Jan 03", "event": "Critics Choice Award Winners (CCA)"},
-    {"date": "Jan 03", "event": "Actor Award Nomination Voting Ends – 8pm ET (ACTOR)"},
+    {"date": "Jan 03", "event": "Actor Award Nomination Voting Ends ACTOR) - 8pm ET"},
     {"date": "Jan 04", "event": "Set Decorators Society of America Nominations (SDSA)"},
     {"date": "Jan 04", "event": "BAFTA Longlist Voting Ends – All Other Categories (BAFTA)"},
     {"date": "Jan 05", "event": "New York Film Critics Circle Awards Gala (NYFCC)"},
@@ -70,8 +67,8 @@ awards_data = [
     {"date": "Jan 08", "event": "American Film Institute Awards Luncheon (AFI)"},
     {"date": "Jan 09", "event": "AARP The Magazine Movies for Grownups Winners (AARP)"},
     {"date": "Jan 09", "event": "Los Angeles Film Critics Association Awards Banquet (LAFCA)"},
-    {"date": "Jan 10", "event": "84th Golden Globe Winners (GG)"},
-    {"date": "Jan 11", "event": "Oscar Nomination Voting Begins – 12pm ET (AMPAS)"},
+    {"date": "Jan 10", "event": "84th Golden Globe Winners (GG) - 8pm ET"},
+    {"date": "Jan 11", "event": "Oscar Nomination Voting Begins (AMPAS) – 12pm ET"},
     {"date": "Jan 11", "event": "Cinema Eye Honors Winners (CEHA)"},
     {"date": "Jan 11", "event": "Motion Picture Sound Editors Golden Reel Nominations (MPSE)"},
     {"date": "Jan 11", "event": "Online Film Critics Society Nominations (OFCS)"},
@@ -84,14 +81,14 @@ awards_data = [
     {"date": "Jan 13", "event": "Actor Award Winner Voting Begins (ACTOR)"},
     {"date": "Jan 14", "event": "American Cinema Editors Eddie Nominations (ACE)"},
     {"date": "Jan 14", "event": "BAFTA Round Two Voting Ends (BAFTA)"},
-    {"date": "Jan 15", "event": "Oscar Nomination Voting Ends – 8pm ET (AMPAS)"},
+    {"date": "Jan 15", "event": "Oscar Nomination Voting Ends (AMPAS) – 8pm ET"},
     {"date": "Jan 16", "event": "European Film Award Winners (EFA)"},
     {"date": "Jan 18", "event": "North Dakota Film Society Winners (NDFS)"},
     {"date": "Jan 19", "event": "BAFTA Nominations (BAFTA)"},
     {"date": "Jan 19", "event": "Visual Effects Society Nominations (VES)"},
     {"date": "Jan 19", "event": "Guild of Music Supervisors Nominations (GMS)"},
     {"date": "Jan 20", "event": "Annie Award Nominations (ANNIE)"},
-    {"date": "Jan 21", "event": "Oscar Nominations Announced (AMPAS)"},
+    {"date": "Jan 21", "event": "Oscar Nominations Announced (AMPAS) - 5:30am ET"},
     {"date": "Jan 22", "event": "Producers Guild of America Winner Voting Begins (PGA)"},
     {"date": "Jan 25", "event": "Online Film Critics Society Winners (OFCS)"},
     {"date": "Jan 25", "event": "North Carolina Film Critics Association Winners (NCFCA)"},
@@ -101,6 +98,7 @@ awards_data = [
     {"date": "Jan 28", "event": "Association of Motion Picture Sound Feature Film Winner (AMPS)"},
     {"date": "Jan 29", "event": "Directors Guild of America Winner Voting Ends (DGA)"},
     {"date": "Jan 30", "event": "Directors Guild of America Winners (DGA)"},
+
     {"date": "Feb 04", "event": "Society of Composers and Lyricists Winners (SCL)"},
     {"date": "Feb 06", "event": "American Cinema Editors Eddie Winners (ACE)"},
     {"date": "Feb 06", "event": "British Society of Cinematographers Winners (BSC)"},
@@ -115,21 +113,21 @@ awards_data = [
     {"date": "Feb 20", "event": "Makeup Artists and Hair Stylists Guild Winners (MUAHS)"},
     {"date": "Feb 20", "event": "Annie Award Winners (ANNIE)"},
     {"date": "Feb 20", "event": "USC Scripter Winners (USC)"},
-    {"date": "Feb 21", "event": "BAFTA Winners (BAFTA)"},
+    {"date": "Feb 21", "event": "BAFTA Winners (BAFTA) - 2pm ET"},
     {"date": "Feb 21", "event": "Set Decorators Society of America Winners (SDSA)"},
     {"date": "Feb 21", "event": "Guild of Music Supervisors Winners (GMS)"},
     {"date": "Feb 25", "event": "Costume Designers Guild Winners (CDG)"},
-    {"date": "Feb 25", "event": "Oscar Winner Voting Begins – 12pm ET (AMPAS)"},
-    {"date": "Feb 26", "event": "Actor Award Winner Voting Ends – 3pm ET (ACTOR)"},
+    {"date": "Feb 25", "event": "Oscar Winner Voting Begins (AMPAS) – 12pm ET"},
+    {"date": "Feb 26", "event": "Actor Award Winner Voting Ends (ACTOR) – 3pm ET"},
     {"date": "Feb 27", "event": "Producers Guild of America Winners (PGA)"},
     {"date": "Feb 27", "event": "Art Directors Guild Winners (ADG)"},
-    {"date": "Feb 28", "event": "Actor Award Winners (ACTOR)"},
-    {"date": "Mar 04", "event": "Oscar Winner Voting Ends – 8pm ET (AMPAS)"},
+    {"date": "Feb 28", "event": "Actor Award Winners (ACTOR) - 8pm ET"},
+    {"date": "Mar 04", "event": "Oscar Winner Voting Ends (AMPAS) – 8pm ET"},
     {"date": "Mar 06", "event": "Cinema Audio Society Winners (CAS)"},
-    {"date": "Mar 06", "event": "Independent Spirit Award Winners (SPIRIT)"},
+    {"date": "Mar 06", "event": "Independent Spirit Award Winners (SPIRIT) - 5pm ET"},
     {"date": "Mar 07", "event": "American Society of Cinematographers Winners (ASC)"},
     {"date": "Mar 07", "event": "Motion Picture Sound Editors Golden Reel Winners (MPSE)"},
-    {"date": "Mar 14", "event": "99th Academy Award Winners (AMPAS)"}
+    {"date": "Mar 14", "event": "99th Academy Award Winners (AMPAS) - 7pm ET"}
 ]
 
 intents = discord.Intents.default()
@@ -185,12 +183,4 @@ async def search_awards(ctx, acronym: str):
     else:
         await ctx.send(f"No awards found for acronym: {acronym.upper()}")
 
-async def main():
-    await start_server()
-    token = os.environ.get("DISCORD_TOKEN")
-    if not token:
-        raise ValueError("DISCORD_TOKEN environment variable not set")
-    await bot.start(token)
-
-if __name__ == "__main__":
-    asyncio.run(main())
+bot.run('MTU2NzU4OTgwNDUwMDE5MzQ1Mg.GSDYMT.98jhRdBVHd6FUqqleW_NHyRNRpTHTicJPSvTtw')
