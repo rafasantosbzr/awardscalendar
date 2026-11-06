@@ -1,6 +1,9 @@
+import os
 import discord
 from discord.ext import commands
 import datetime
+import asyncio
+from keep_alive import start_server
 
 # The Complete 2026-2027 Awards Season Calendar
 awards_data = [
@@ -182,4 +185,12 @@ async def search_awards(ctx, acronym: str):
     else:
         await ctx.send(f"No awards found for acronym: {acronym.upper()}")
 
-bot.run('MTU2NzU4OTgwNDUwMDE5MzQ1Mg.GSDYMT.98jhRdBVHd6FUqqleW_NHyRNRpTHTicJPSvTtw')
+async def main():
+    await start_server()
+    token = os.environ.get("DISCORD_TOKEN")
+    if not token:
+        raise ValueError("DISCORD_TOKEN environment variable not set")
+    await bot.start(token)
+
+if __name__ == "__main__":
+    asyncio.run(main())
