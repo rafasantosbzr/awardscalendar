@@ -8,7 +8,7 @@ from keep_alive import start_server
 # The Complete 2026-2027 Awards Season Calendar
 awards_data = [
     {"date": "Nov 08", "event": "Critics Choice Documentary Award Winners (CCDA) - 7pm ET"},
-    {"date": "Nov 12", "event": "Cinema Eye Honors Feature Nominations (CEHA)"},
+    {"date": "Nov 12", "event": "Cinema Eye Honors Feature Nominations (CEHA) - 1pm ET"},
     {"date": "Nov 14", "event": "European Film Award Nominations (EFA)"},
     {"date": "Nov 15", "event": "Governors Awards (AMPAS)"},
     {"date": "Nov 16", "event": "Golden Globe TV & Podcast Nomination Voting Begins (GG)"},
