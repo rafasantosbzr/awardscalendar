@@ -8,7 +8,7 @@ from keep_alive import start_server
 # The Complete 2026-2027 Awards Season Calendar
 awards_data = [
     {"date": "Nov 08", "event": "Critics Choice Documentary Award Winners (CCDA) - 7pm ET"},
-    {"date": "Nov 12", "event": "Cinema Eye Honors Feature Nominations (CEHA) - 1pm ET"},
+    {"date": "Nov 12", "event": "Cinema Eye Honors Feature Nominations (CEH) - 1pm ET"},
     {"date": "Nov 14", "event": "European Film Award Nominations (EFA)"},
     {"date": "Nov 15", "event": "Governors Awards (AMPAS)"},
     {"date": "Nov 16", "event": "Golden Globe TV & Podcast Nomination Voting Begins (GG)"},
@@ -39,6 +39,7 @@ awards_data = [
     {"date": "Dec 14", "event": "Seattle Film Critics Society Winners (SFCS)"},
     {"date": "Dec 14", "event": "Actor Award Nomination Voting Begins (ACTOR)"},
     {"date": "Dec 14", "event": "Directors Guild of America Nomination Voting Begins (DGA)"},
+    {"date": "Dec 14", "event": "Cinema Eye Honors Shorts Nominees Announced (CEH)"},
     {"date": "Dec 14", "event": "Writers Guild of America Nomination Voting Begins (WGA)"},
     {"date": "Dec 15", "event": "Oscar Shortlists Announced (AMPAS)"},
     {"date": "Dec 16", "event": "Casting Society of America Artios Film Nominations (CSA)"},
@@ -79,7 +80,7 @@ awards_data = [
     {"date": "Jan 09", "event": "BAFTA Tea Party (BAFTA)"},
     {"date": "Jan 10", "event": "84th Golden Globe Winners (GG) - 8pm ET"},
     {"date": "Jan 11", "event": "Oscar Nomination Voting Begins (AMPAS) – 12pm ET"},
-    {"date": "Jan 11", "event": "Cinema Eye Honors Winners (CEHA)"},
+    {"date": "Jan 11", "event": "Cinema Eye Honors Winners (CEH)"},
     {"date": "Jan 11", "event": "Motion Picture Sound Editors Golden Reel Nominations (MPSE)"},
     {"date": "Jan 11", "event": "Online Film Critics Society Nominations (OFCS)"},
     {"date": "Jan 11", "event": "North Carolina Film Critics Association Nominations (NCFCA)"},
