@@ -2,10 +2,30 @@ import os
 import discord
 from discord.ext import commands
 import datetime
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import asyncio
 from keep_alive import start_server
 
-# The Complete 2026-2027 Awards Season Calendar
+# Common timezone abbreviations mapped to standard IANA timezones
+TZ_ALIASES = {
+    # North America
+    "ET": "America/New_York", "EST": "America/New_York", "EDT": "America/New_York",
+    "CT": "America/Chicago", "CST": "America/Chicago", "CDT": "America/Chicago",
+    "MT": "America/Denver", "MST": "America/Denver", "MDT": "America/Denver",
+    "PT": "America/Los_Angeles", "PST": "America/Los_Angeles", "PDT": "America/Los_Angeles",
+    # South America
+    "BRT": "America/Sao_Paulo", "ART": "America/Argentina/Buenos_Aires",
+    # Europe
+    "UK": "Europe/London", "GMT": "Europe/London", "BST": "Europe/London",
+    "CET": "Europe/Paris", "CEST": "Europe/Paris", "WEST": "Europe/Lisbon",
+    # Asia & Oceania
+    "IST": "Asia/Kolkata", "JST": "Asia/Tokyo", "KST": "Asia/Seoul",
+    "AEST": "Australia/Sydney", "AEDT": "Australia/Sydney",
+    # Universal
+    "UTC": "UTC"
+}
+
+# The Complete 2026-2027 Awards Season Calendar (sorted chronologically)
 awards_data = [
     {"date": "Nov 08", "event": "Critics Choice Documentary Award Winners (CCDA) - 7pm ET"},
     {"date": "Nov 12", "event": "Cinema Eye Honors Feature Nominations (CEH) - 1pm ET"},
@@ -56,7 +76,7 @@ awards_data = [
     {"date": "Jan 02", "event": "Golden Globe Winner Voting Ends (GG)"},
     {"date": "Jan 02", "event": "National Society of Film Critics Awards (NSFC)"},
     {"date": "Jan 03", "event": "Critics Choice Award Winners (CCA)"},
-    {"date": "Jan 03", "event": "Actor Award Nomination Voting Ends ACTOR) - 8pm ET"},
+    {"date": "Jan 03", "event": "Actor Award Nomination Voting Ends (ACTOR) - 8pm ET"},
     {"date": "Jan 04", "event": "Set Decorators Society of America Nominations (SDSA)"},
     {"date": "Jan 04", "event": "BAFTA Longlist Voting Ends – All Other Categories (BAFTA)"},
     {"date": "Jan 05", "event": "New York Film Critics Circle Awards Ceremony (NYFCC)"},
@@ -119,8 +139,8 @@ awards_data = [
     {"date": "Feb 14", "event": "Satellite Award Winners (IPA)"},
     {"date": "Feb 16", "event": "BAFTA Winner Voting Ends (BAFTA)"},
     {"date": "Feb 16", "event": "Oscar Nominees Luncheon (AMPAS)"},
-    {"date": "Feb 17", "event": "Visual Effects Society Winners (VES)"},
     {"date": "Feb 16", "event": "Casting Society of America Artios Film Nominations (CSA)"},
+    {"date": "Feb 17", "event": "Visual Effects Society Winners (VES)"},
     {"date": "Feb 19", "event": "Producers Guild of America Winner Voting Ends (PGA)"},
     {"date": "Feb 20", "event": "Makeup Artists and Hair Stylists Guild Winners (MUAHS)"},
     {"date": "Feb 20", "event": "Annie Award Winners (ANNIE)"},
@@ -146,30 +166,51 @@ intents = discord.Intents.default()
 intents.message_content = True
 bot = commands.Bot(command_prefix='!', intents=intents)
 
-def get_event_date(date_str):
-    today = datetime.date.today()
+def get_today_in_tz(tz_input: str) -> tuple[datetime.date, str]:
+    """Resolves an alias or IANA timezone string and returns (current_date, resolved_tz_name)."""
+    tz_name = TZ_ALIASES.get(tz_input.upper(), tz_input)
+    tz_info = ZoneInfo(tz_name)
+    return datetime.datetime.now(tz_info).date(), tz_name
+
+def get_event_date(date_str: str, reference_today: datetime.date) -> datetime.date:
     temp_date = datetime.datetime.strptime(date_str, "%b %d")
-    year = today.year + 1 if temp_date.month < 11 else today.year
+    year = reference_today.year + 1 if temp_date.month < 11 else reference_today.year
     return datetime.date(year, temp_date.month, temp_date.day)
 
 @bot.command(name='today')
-async def today_awards(ctx):
-    today = datetime.date.today()
-    events = [item['event'] for item in awards_data if get_event_date(item['date']) == today]
+async def today_awards(ctx, tz: str = "ET"):
+    try:
+        today, tz_name = get_today_in_tz(tz)
+    except (ZoneInfoNotFoundError, ValueError):
+        await ctx.send(
+            f"Unknown timezone `{tz}`. Try an abbreviation like `ET`, `PT`, `UK`, `CET`, `BRT`, "
+            f"or a full IANA name like `America/New_York` or `Europe/London`."
+        )
+        return
+
+    events = [item['event'] for item in awards_data if get_event_date(item['date'], today) == today]
     
     if events:
-        await ctx.send(f"**Awards Today ({today.strftime('%b %d')}):**\n" + "\n".join(events))
+        await ctx.send(f"**Awards Today ({today.strftime('%b %d')} — {tz_name}):**\n" + "\n".join(events))
     else:
-        await ctx.send("No awards scheduled for today.")
+        await ctx.send(f"No awards scheduled for today ({today.strftime('%b %d')} — {tz_name}).")
 
 @bot.command(name='next')
-async def next_awards(ctx):
-    today = datetime.date.today()
+async def next_awards(ctx, tz: str = "ET"):
+    try:
+        today, tz_name = get_today_in_tz(tz)
+    except (ZoneInfoNotFoundError, ValueError):
+        await ctx.send(
+            f"Unknown timezone `{tz}`. Try an abbreviation like `ET`, `PT`, `UK`, `CET`, `BRT`, "
+            f"or a full IANA name like `America/New_York` or `Europe/London`."
+        )
+        return
+
     next_date = None
     events = []
     
     for item in awards_data:
-        e_date = get_event_date(item['date'])
+        e_date = get_event_date(item['date'], today)
         if e_date > today:
             if next_date is None or e_date == next_date:
                 next_date = e_date
@@ -179,7 +220,7 @@ async def next_awards(ctx):
                 
     if events:
         date_str = next_date.strftime('%b %d')
-        await ctx.send(f"**Next Awards ({date_str}):**\n" + "\n".join(events))
+        await ctx.send(f"**Next Awards ({date_str} — from {tz_name}):**\n" + "\n".join(events))
     else:
         await ctx.send("No upcoming awards found.")
 
