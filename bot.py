@@ -32,7 +32,7 @@ awards_data = [
     {"date": "Nov 14", "event": "European Film Award Nominations (EFA)"},
     {"date": "Nov 15", "event": "Governors Awards (AMPAS)"},
     {"date": "Nov 16", "event": "Golden Globe TV & Podcast Nomination Voting Begins (GG)"},
-    {"date": "Nov 16", "event": "69th Annual Grammy Awards Nominations Announcement (GRAMMY)"},
+    {"date": "Nov 16", "event": "Grammy Awards Nominations Announcement (GRAMMY)"},
     {"date": "Nov 17", "event": "International Documentary Association Nominations (IDA)"},
     {"date": "Nov 18", "event": "Hollywood Music in Media Award Winners (HMMA)"},
     {"date": "Nov 23", "event": "Critics Choice Award Shortlists Announced (CCA)"},
@@ -98,7 +98,7 @@ awards_data = [
     {"date": "Jan 09", "event": "AARP The Magazine Movies for Grownups Winners (AARP)"},
     {"date": "Jan 09", "event": "Los Angeles Film Critics Association Awards Banquet (LAFCA)"},
     {"date": "Jan 09", "event": "BAFTA Tea Party (BAFTA)"},
-    {"date": "Jan 10", "event": "84th Golden Globe Winners (GG) - 8pm ET"},
+    {"date": "Jan 10", "event": "Golden Globe Winners (GG) - 8pm ET"},
     {"date": "Jan 11", "event": "Oscar Nomination Voting Begins (AMPAS) – 12pm ET"},
     {"date": "Jan 11", "event": "Cinema Eye Honors Winners (CEH)"},
     {"date": "Jan 11", "event": "Motion Picture Sound Editors Golden Reel Nominations (MPSE)"},
@@ -134,7 +134,7 @@ awards_data = [
     {"date": "Feb 06", "event": "American Cinema Editors Eddie Winners (ACE)"},
     {"date": "Feb 06", "event": "British Society of Cinematographers Winners (BSC)"},
     {"date": "Feb 07", "event": "London Film Critics’ Circle Winners (LFCC)"},
-    {"date": "Feb 07", "event": "69th Annual Grammy Awards Ceremony (GRAMMY) - 7pm ET"},
+    {"date": "Feb 07", "event": "Grammy Awards Ceremony (GRAMMY) - 7pm ET"},
     {"date": "Feb 13", "event": "Writers Guild of America Winners (WGA)"},
     {"date": "Feb 14", "event": "Satellite Award Winners (IPA)"},
     {"date": "Feb 16", "event": "BAFTA Winner Voting Ends (BAFTA)"},
@@ -159,18 +159,38 @@ awards_data = [
     {"date": "Mar 06", "event": "Independent Spirit Award Winners (SPIRIT) - 5pm ET"},
     {"date": "Mar 07", "event": "American Society of Cinematographers Winners (ASC)"},
     {"date": "Mar 07", "event": "Motion Picture Sound Editors Golden Reel Winners (MPSE)"},
-    {"date": "Mar 14", "event": "99th Academy Award Winners (AMPAS) - 7pm ET"}
+    {"date": "Mar 14", "event": "Oscar Winners (AMPAS) - 7pm ET"}
 ]
 
 intents = discord.Intents.default()
 intents.message_content = True
 bot = commands.Bot(command_prefix='!', intents=intents)
 
+# Reverse lookup map for IANA names whose %Z returns numeric offsets (e.g., "-03")
+IANA_TO_ACRONYM = {
+    "America/Sao_Paulo": "BRT",
+    "America/Argentina/Buenos_Aires": "ART",
+    "Asia/Kolkata": "IST",
+}
+
 def get_today_in_tz(tz_input: str) -> tuple[datetime.date, str]:
-    """Resolves an alias or IANA timezone string and returns (current_date, resolved_tz_name)."""
-    tz_name = TZ_ALIASES.get(tz_input.upper(), tz_input)
+    """Resolves an alias or IANA timezone string and returns (current_date, display_acronym)."""
+    upper_input = tz_input.upper()
+    tz_name = TZ_ALIASES.get(upper_input, tz_input)
     tz_info = ZoneInfo(tz_name)
-    return datetime.datetime.now(tz_info).date(), tz_name
+    now = datetime.datetime.now(tz_info)
+
+    # 1. If the user explicitly typed an alias (e.g., "ET", "UK", "BRT"), keep it
+    if upper_input in TZ_ALIASES:
+        display_tz = upper_input
+    # 2. Otherwise, check if it's in our manual fallback map
+    elif tz_name in IANA_TO_ACRONYM:
+        display_tz = IANA_TO_ACRONYM[tz_name]
+    # 3. Otherwise, let Python extract the active acronym (e.g., "EST", "CET", "JST")
+    else:
+        display_tz = now.strftime("%Z")
+
+    return now.date(), display_tz
 
 def get_event_date(date_str: str, reference_today: datetime.date) -> datetime.date:
     temp_date = datetime.datetime.strptime(date_str, "%b %d")
