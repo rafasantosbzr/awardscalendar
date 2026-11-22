@@ -36,7 +36,7 @@ awards_data = [
     {"date": "Nov 17", "event": "International Documentary Association Nominations (IDA)"},
     {"date": "Nov 18", "event": "Hollywood Music in Media Award Winners (HMMA)"},
     {"date": "Nov 23", "event": "AARP Awards Nominees Announced (AARP) - 12pm ET"},
-    {"date": "Nov 23", "event": "Critics Choice Award Shortlists Announced (CCA)"},
+    {"date": "Nov 23", "event": "Critics Choice Award BTL Shortlists (CCA)"},
     {"date": "Nov 24", "event": "Golden Globe Film Nomination Voting Begins (GG)"},
     {"date": "Nov 30", "event": "Gotham Award Winners (GOTHAM)"},
     {"date": "Dec 01", "event": "New York Film Critics Circle Winners (NYFCC)"},
