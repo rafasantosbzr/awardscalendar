@@ -38,6 +38,7 @@ awards_data = [
     {"date": "Nov 23", "event": "AARP Awards Nominees Announced (AARP) - 12pm ET"},
     {"date": "Nov 23", "event": "Critics Choice Award BTL Shortlists (CCA) - 12pm ET"},
     {"date": "Nov 24", "event": "Golden Globe Film Nomination Voting Begins (GG)"},
+    {"date": "Dec 06", "event": "British Independent Film Award Craft Winners (BIFA)"},
     {"date": "Nov 30", "event": "Gotham Award Winners (GOTHAM)"},
     {"date": "Dec 01", "event": "New York Film Critics Circle Winners (NYFCC)"},
     {"date": "Dec 02", "event": "National Board of Review Winners (NBR)"},
