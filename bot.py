@@ -249,16 +249,42 @@ async def next_awards(ctx, tz: str = "ET"):
         await ctx.send("No upcoming awards found.")
 
 @bot.command(name='search')
-async def search_awards(ctx, acronym: str):
+async def search_awards(ctx, *acronyms: str):
+    cleaned = []
+    seen_acronyms = set()
+    for raw in acronyms:
+        for part in raw.split(","):
+            code = part.strip().upper()
+            if code and code not in seen_acronyms:
+                seen_acronyms.add(code)
+                cleaned.append(code)
+
+    if not cleaned:
+        await ctx.send("Please provide at least one acronym, e.g. `!search GG CCA` or `!search AMPAS`.")
+        return
+
+    targets = {f"({code})" for code in cleaned}
     results = []
     for item in awards_data:
-        if f"({acronym.upper()})" in item['event']:
+        if any(tag in item['event'] for tag in targets):
             results.append(f"**{item['date']}**: {item['event']}")
-            
-    if results:
-        await ctx.send(f"**Search Results for {acronym.upper()}:**\n" + "\n".join(results))
-    else:
-        await ctx.send(f"No awards found for acronym: {acronym.upper()}")
+
+    query_label = ", ".join(cleaned)
+    if not results:
+        await ctx.send(f"No awards found for: {query_label}")
+        return
+
+    header = f"**Search Results for {query_label}:**\n"
+    message = header
+    for line in results:
+        # Keep messages under Discord's 2000-character limit
+        if len(message) + len(line) + 1 > 1990:
+            await ctx.send(message)
+            message = ""
+        message += ("\n" if message else "") + line
+
+    if message:
+        await ctx.send(message)
 
 async def main():
     await start_server()
