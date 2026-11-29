@@ -209,6 +209,21 @@ def get_event_date(date_str: str, reference_today: datetime.date) -> datetime.da
     year = reference_today.year + 1 if temp_date.month < 11 else reference_today.year
     return datetime.date(year, temp_date.month, temp_date.day)
 
+async def send_chunked(ctx, chunks: list[str], header: str = "", sep: str = "\n", limit: int = 1990):
+    """Sends joined chunks in one or more messages while staying under Discord's length limit."""
+    message = header
+    for chunk in chunks:
+        joiner = sep if message != header else ""
+        if len(message) + len(joiner) + len(chunk) > limit:
+            if message:
+                await ctx.send(message)
+            message = chunk
+        else:
+            message += joiner + chunk
+
+    if message:
+        await ctx.send(message)
+
 @bot.command(name='today')
 async def today_awards(ctx, tz: str = "ET"):
     try:
@@ -221,11 +236,49 @@ async def today_awards(ctx, tz: str = "ET"):
         return
 
     events = [item['event'] for item in awards_data if get_event_date(item['date'], today) == today]
-    
+
     if events:
         await ctx.send(f"**Awards Today ({today.strftime('%b %d')} — {tz_name}):**\n" + "\n".join(events))
     else:
         await ctx.send(f"No awards scheduled for today ({today.strftime('%b %d')} — {tz_name}).")
+
+@bot.command(name='week')
+async def week_awards(ctx, tz: str = "ET"):
+    try:
+        today, tz_name = get_today_in_tz(tz)
+    except (ZoneInfoNotFoundError, ValueError):
+        await ctx.send(
+            f"Unknown timezone `{tz}`. Try an abbreviation like `ET`, `PT`, `UK`, `CET`, `BRT`, "
+            f"or a full IANA name like `America/New_York` or `Europe/London`."
+        )
+        return
+
+    end_date = today + datetime.timedelta(days=6)
+    grouped_events: dict[datetime.date, list[str]] = {}
+
+    for item in awards_data:
+        e_date = get_event_date(item['date'], today)
+        if today <= e_date <= end_date:
+            grouped_events.setdefault(e_date, []).append(item['event'])
+
+    window_label = f"{today.strftime('%b %d')} – {end_date.strftime('%b %d')} — {tz_name}"
+    if not grouped_events:
+        await ctx.send(f"No awards scheduled for the next 7 days ({window_label}).")
+        return
+
+    blocks = []
+    for e_date in sorted(grouped_events):
+        today_tag = " (Today)" if e_date == today else ""
+        day_header = f"**{e_date.strftime('%a, %b %d')}{today_tag}**"
+        day_items = "\n".join(f"• {ev}" for ev in grouped_events[e_date])
+        blocks.append(f"{day_header}\n{day_items}")
+
+    await send_chunked(
+        ctx,
+        blocks,
+        header=f"**Awards Next 7 Days ({window_label}):**\n\n",
+        sep="\n\n",
+    )
 
 @bot.command(name='next')
 async def next_awards(ctx, tz: str = "ET"):
@@ -240,7 +293,7 @@ async def next_awards(ctx, tz: str = "ET"):
 
     next_date = None
     events = []
-    
+
     for item in awards_data:
         e_date = get_event_date(item['date'], today)
         if e_date > today:
@@ -249,7 +302,7 @@ async def next_awards(ctx, tz: str = "ET"):
                 events.append(item['event'])
             elif e_date > next_date:
                 break
-                
+
     if events:
         date_str = next_date.strftime('%b %d')
         await ctx.send(f"**Next Awards ({date_str} — from {tz_name}):**\n" + "\n".join(events))
@@ -282,17 +335,12 @@ async def search_awards(ctx, *acronyms: str):
         await ctx.send(f"No awards found for: {query_label}")
         return
 
-    header = f"**Search Results for {query_label}:**\n"
-    message = header
-    for line in results:
-        # Keep messages under Discord's 2000-character limit
-        if len(message) + len(line) + 1 > 1990:
-            await ctx.send(message)
-            message = ""
-        message += ("\n" if message else "") + line
-
-    if message:
-        await ctx.send(message)
+    await send_chunked(
+        ctx,
+        results,
+        header=f"**Search Results for {query_label}:**\n",
+        sep="\n",
+    )
 
 async def main():
     await start_server()
