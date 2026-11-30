@@ -39,7 +39,11 @@ awards_data = [
     {"date": "Nov 23", "event": "Critics Choice Award BTL Shortlists (CCA) - 12pm ET"},
     {"date": "Nov 24", "event": "Golden Globe Film Nomination Voting Begins (GG)"},
     {"date": "Nov 24", "event": "British Independent Film Award Craft Winners (BIFA)"},
-    {"date": "Nov 30", "event": "Gotham Award Winners (GOTHAM) - 7pm ET"},
+    {
+        "date": "Nov 30",
+        "event": "Gotham Award Winners (GOTHAM) - 7pm ET",
+        "url": "https://www.youtube.com/watch?v=mzKkOhUKMQk",
+    },
     {"date": "Dec 01", "event": "New York Film Critics Circle Winners (NYFCC)"},
     {"date": "Dec 02", "event": "National Board of Review Winners (NBR)"},
     {"date": "Dec 02", "event": "Independent Spirit Award Nominations (SPIRIT) - 10am ET"},
@@ -186,6 +190,15 @@ IANA_TO_ACRONYM = {
     "Asia/Kolkata": "IST",
 }
 
+def format_event(item: dict) -> str:
+    """Formats an award item, turning an optional 'url' into a Discord masked hyperlink."""
+    text = item["event"]
+    url = item.get("url")
+    if url:
+        label = item.get("link_text", "Watch Live")
+        return f"{text} ([{label}]({url}))"
+    return text
+
 def get_today_in_tz(tz_input: str) -> tuple[datetime.date, str]:
     """Resolves an alias or IANA timezone string and returns (current_date, display_acronym)."""
     upper_input = tz_input.upper()
@@ -236,7 +249,7 @@ async def today_awards(ctx, tz: str = "ET"):
         )
         return
 
-    events = [item['event'] for item in awards_data if get_event_date(item['date'], today) == today]
+    events = [format_event(item) for item in awards_data if get_event_date(item['date'], today) == today]
 
     if events:
         await ctx.send(f"**Awards Today ({today.strftime('%b %d')} — {tz_name}):**\n" + "\n".join(events))
@@ -260,7 +273,7 @@ async def week_awards(ctx, tz: str = "ET"):
     for item in awards_data:
         e_date = get_event_date(item['date'], today)
         if today <= e_date <= end_date:
-            grouped_events.setdefault(e_date, []).append(item['event'])
+            grouped_events.setdefault(e_date, []).append(format_event(item))
 
     window_label = f"{today.strftime('%b %d')} – {end_date.strftime('%b %d')} — {tz_name}"
     if not grouped_events:
@@ -300,7 +313,7 @@ async def next_awards(ctx, tz: str = "ET"):
         if e_date > today:
             if next_date is None or e_date == next_date:
                 next_date = e_date
-                events.append(item['event'])
+                events.append(format_event(item))
             elif e_date > next_date:
                 break
 
@@ -329,7 +342,7 @@ async def search_awards(ctx, *acronyms: str):
     results = []
     for item in awards_data:
         if any(tag in item['event'] for tag in targets):
-            results.append(f"**{item['date']}**: {item['event']}")
+            results.append(f"**{item['date']}**: {format_event(item)}")
 
     query_label = ", ".join(cleaned)
     if not results:
