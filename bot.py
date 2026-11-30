@@ -44,7 +44,7 @@ awards_data = [
         "event": "Gotham Award Winners (GOTHAM) - 7pm ET",
         "url": "https://www.youtube.com/watch?v=mzKkOhUKMQk",
     },
-    {"date": "Dec 01", "event": "New York Film Critics Circle Winners (NYFCC)"},
+    {"date": "Dec 01", "event": "New York Film Critics Circle Winners (NYFCC) - 9am ET"},
     {"date": "Dec 02", "event": "National Board of Review Winners (NBR)"},
     {"date": "Dec 02", "event": "Independent Spirit Award Nominations (SPIRIT) - 10am ET"},
     {"date": "Dec 02", "event": "Astra Film Awards Nominations Announced (ASTRA) - 12pm ET"},
