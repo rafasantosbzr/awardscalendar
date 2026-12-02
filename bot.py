@@ -50,7 +50,7 @@ awards_data = [
     {"date": "Dec 02", "event": "Atlanta Film Critics Circle Winners (AFCC) - 9am ET ✅"},
     {"date": "Dec 02", "event": "Independent Spirit Award Nominations (SPIRIT) - 11am ET ✅"},
     {"date": "Dec 02", "event": "Astra Film Awards Nominations Announced (ASTRA) - 12pm ET ✅"},
-    {"date": "Dec 02", "event": "National Board of Review Winners (NBR) - 2:30pm ET"},
+    {"date": "Dec 02", "event": "National Board of Review Winners (NBR) - 2:30pm ET ✅"},
     {"date": "Dec 03", "event": "AFI Top 10 Films of 2026 (AFI)"},
     {"date": "Dec 04", "event": "International Documentary Association Winners (IDA)"},
     {"date": "Dec 04", "event": "Critics Choice Award Nominations (CCA)"},
