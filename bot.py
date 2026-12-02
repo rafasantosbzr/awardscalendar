@@ -51,7 +51,7 @@ awards_data = [
     {"date": "Dec 04", "event": "Golden Globe Film Nomination Voting Ends (GG)"},
     {"date": "Dec 06", "event": "British Independent Film Award Winners (BIFA)"},
     {"date": "Dec 06", "event": "Los Angeles Film Critics Association Winners (LAFCA)"},
-    {"date": "Dec 07", "event": "Golden Globe Nominations (GG) - 5am ET"},
+    {"date": "Dec 07", "event": "Golden Globe Nominations (GG) - 7:55am ET"},
     {"date": "Dec 07", "event": "Oscar Shortlist Voting Begins (AMPAS) – 12pm ET"},
     {"date": "Dec 07", "event": "African American Film Critics Association Award Winners (AAFCA)"},
     {"date": "Dec 07", "event": "Seattle Film Critics Society Nominations (SFCS)"},
