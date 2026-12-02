@@ -80,7 +80,7 @@ awards_data = [
     {"date": "Dec 12", "event": "Actors on Actors: Jaafar Jackson and John Leguizamo (AXA)"},
     {"date": "Dec 13", "event": "San Francisco Bay Area Film Critics Circle Award Winners (SFBAFCC)"},
     {"date": "Dec 13", "event": "Toronto Film Critics Association Winners (TFCA)"},
-    {"date": "Dec 13", "event": "Actors on Actors: Jordan Firstman and Guitarricadelafuente (AxA)"},
+    {"date": "Dec 13", "event": "Actors on Actors: Jordan Firstman and Guitarricadelafuente (AXA)"},
     {"date": "Dec 14", "event": "Seattle Film Critics Society Winners (SFCS)"},
     {"date": "Dec 14", "event": "Actor Award Nomination Voting Begins (ACTOR)"},
     {"date": "Dec 14", "event": "Directors Guild of America Nomination Voting Begins (DGA)"},
