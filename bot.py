@@ -18,6 +18,11 @@ TZ_ALIASES = {
     # Europe
     "UK": "Europe/London", "GMT": "Europe/London", "BST": "Europe/London",
     "CET": "Europe/Paris", "CEST": "Europe/Paris", "WEST": "Europe/Lisbon",
+    # Russia
+    "KALT": "Europe/Kaliningrad", "MSK": "Europe/Moscow", "SAMT": "Europe/Samara",
+    "YEKT": "Asia/Yekaterinburg", "OMST": "Asia/Omsk", "KRAT": "Asia/Krasnoyarsk",
+    "NOVT": "Asia/Novosibirsk", "IRKT": "Asia/Irkutsk", "YAKT": "Asia/Yakutsk",
+    "VLAT": "Asia/Vladivostok", "MAGT": "Asia/Magadan", "PETT": "Asia/Kamchatka",
     # Asia & Oceania
     "IST": "Asia/Kolkata", "JST": "Asia/Tokyo", "KST": "Asia/Seoul",
     "AEST": "Australia/Sydney", "AEDT": "Australia/Sydney",
