@@ -42,7 +42,7 @@ awards_data = [
     {"date": "Nov 30", "event": "Gotham Award Winners (GOTHAM) - 7pm ET"},
     {"date": "Dec 01", "event": "New York Film Critics Circle Winners (NYFCC) - 9am ET"},
     {"date": "Dec 02", "event": "National Board of Review Winners (NBR)"},
-    {"date": "Dec 02", "event": "Independent Spirit Award Nominations (SPIRIT) - 10am ET"},
+    {"date": "Dec 02", "event": "Independent Spirit Award Nominations (SPIRIT) - 11am ET"},
     {"date": "Dec 02", "event": "Astra Film Awards Nominations Announced (ASTRA) - 12pm ET"},
     {"date": "Dec 02", "event": "Atlanta Film Critics Circle Winners (AFCC)"},
     {"date": "Dec 03", "event": "AFI Top 10 Films of 2026 (AFI)"},
