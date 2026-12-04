@@ -54,7 +54,7 @@ awards_data = [
     {"date": "Dec 03", "event": "AFI Top 10 Films of 2026 (AFI) ✅"},
     {"date": "Dec 04", "event": "Critics Choice Award Nominations (CCA) - 12pm ET ✅"},
     {"date": "Dec 04", "event": "Michigan Movie Critics Guild Nominations (MMCG) - 12pm ET ✅"},
-    {"date": "Dec 04", "event": "Actors on Actors: Amanda Seyfried and Seth Rogen (AOA) - 4pm ET"},
+    {"date": "Dec 04", "event": "Actors on Actors: Amanda Seyfried and Seth Rogen (AOA) - 4pm ET ✅, "url":"https://www.youtube.com/watch?v=sgwACKQcJos"},
     {"date": "Dec 04", "event": "International Documentary Association Winners (IDA) - 9:30pm ET"},
     {"date": "Dec 04", "event": "BAFTA Longlist Voting Begins (BAFTA)"},
     {"date": "Dec 04", "event": "Golden Globe Film Nomination Voting Ends (GG)"},
@@ -218,7 +218,7 @@ def format_event(item: dict) -> str:
     text = item["event"]
     url = item.get("url")
     if url:
-        label = item.get("link_text", "Watch Live")
+        label = item.get("link_text", "Watch Here")
         return f"{text} ([{label}]({url}))"
     return text
 
