@@ -58,7 +58,7 @@ awards_data = [
     {"date": "Dec 04", "event": "International Documentary Association Winners (IDA) - 9:30pm ET ✅"},
     {"date": "Dec 04", "event": "BAFTA Longlist Voting Begins (BAFTA) ✅"},
     {"date": "Dec 04", "event": "Golden Globe Film Nomination Voting Ends (GG) ✅"},
-    {"date": "Dec 05", "event": "Actors on Actors: Glenn Close and John Malkovich (AOA) - 4pm ET"},
+    {"date": "Dec 05", "event": "Actors on Actors: Glenn Close and John Malkovich (AOA) - 4pm ET ✅"},
     {"date": "Dec 06", "event": "British Independent Film Award Winners (BIFA)"},
     {"date": "Dec 06", "event": "Los Angeles Film Critics Association Winners (LAFCA)"},
     {"date": "Dec 06", "event": "Kansas City Film Critics Circle Winners (KCFCC)"},
