@@ -64,7 +64,7 @@ awards_data = [
     {"date": "Dec 06", "event": "Kansas City Film Critics Circle Winners (KCFCC) - 3pm ET ✅"},
     {"date": "Dec 06", "event": "Washington DC Area Film Critics Association Winners (WAFCA) - 3pm ET ✅"},
     {"date": "Dec 06", "event": "British Independent Film Award Winners (BIFA) - 3:30pm ET"},
-    {"date": "Dec 06", "event": "Actors on Actors: Sylvester Stallone and Anthony Ippolito (AOA) - 4pm ET"},
+    {"date": "Dec 06", "event": "Actors on Actors: Sylvester Stallone and Anthony Ippolito (AOA) - 4pm ET ✅"},
     {"date": "Dec 07", "event": "Golden Globe Nominations (GG) - 7:55am ET"},
     {"date": "Dec 07", "event": "Oscar Shortlist Voting Begins (AMPAS) – 12pm ET"},
     {"date": "Dec 07", "event": "African American Film Critics Association Award Winners (AAFCA)"},
