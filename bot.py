@@ -60,7 +60,7 @@ awards_data = [
     {"date": "Dec 04", "event": "Golden Globe Film Nomination Voting Ends (GG) ✅"},
     {"date": "Dec 05", "event": "Actors on Actors: Glenn Close and John Malkovich (AOA) - 4pm ET ✅"},
     {"date": "Dec 06", "event": "British Independent Film Award Winners (BIFA)"},
-    {"date": "Dec 06", "event": "Los Angeles Film Critics Association Winners (LAFCA)"},
+    {"date": "Dec 06", "event": "Los Angeles Film Critics Association Winners (LAFCA) - 12:30pm ET"},
     {"date": "Dec 06", "event": "Kansas City Film Critics Circle Winners (KCFCC)"},
     {"date": "Dec 06", "event": "Actors on Actors: Sylvester Stallone and Anthony Ippolito (AOA) - 4pm ET"},
     {"date": "Dec 07", "event": "Golden Globe Nominations (GG) - 7:55am ET"},
