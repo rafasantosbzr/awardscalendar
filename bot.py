@@ -71,7 +71,7 @@ awards_data = [
     {"date": "Dec 07", "event": "Michigan Movie Critics Guild Winners (MMCG) - 12pm ET ✅"},
     {"date": "Dec 07", "event": "Seattle Film Critics Society Nominations (SFCS) - 12pm ET ✅"},
     {"date": "Dec 07", "event": "Matt Damon and Emily Blunt (AOA) - 4pm ET ✅"},
-    {"date": "Dec 08", "event": "Chicago Film Critics Association Nominations (CFCA) - 1pm ET"},
+    {"date": "Dec 08", "event": "Chicago Film Critics Association Nominations (CFCA) - 1pm ET ✅"},
     {"date": "Dec 08", "event": "Whatever the hell Neglia is annoucing (YAP) - 3pm ET"},
     {"date": "Dec 08", "event": "Producers Guild of America Documentary Nominations (PGA)"},
     {"date": "Dec 08", "event": "Actors on Actors: Andrew Garfield and Jesse Eisenberg (AOA) - 4pm ET"},
