@@ -73,7 +73,6 @@ awards_data = [
     {"date": "Dec 07", "event": "Matt Damon and Emily Blunt (AOA) - 4pm ET ✅"},
     {"date": "Dec 08", "event": "Chicago Film Critics Association Nominations (CFCA) - 1pm ET ✅"},
     {"date": "Dec 08", "event": "Producers Guild of America Documentary Nominations (PGA) - 1pm ET ✅"},
-    {"date": "Dec 08", "event": "Whatever the hell Neglia is annoucing (YAP) - 3pm ET"},
     {"date": "Dec 08", "event": "Actors on Actors: Andrew Garfield and Jesse Eisenberg (AOA) - 4pm ET"},
     {"date": "Dec 09", "event": "African American Film Critics Association Award Winners (AAFCA)"},
     {"date": "Dec 09", "event": "Actors on Actors: Léa Seydoux and Adèle Exarchopoulos (AOA) - 4pm ET"},
