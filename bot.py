@@ -74,7 +74,7 @@ awards_data = [
     {"date": "Dec 08", "event": "Chicago Film Critics Association Nominations (CFCA) - 1pm ET ✅"},
     {"date": "Dec 08", "event": "Producers Guild of America Documentary Nominations (PGA) - 1pm ET ✅"},
     {"date": "Dec 08", "event": "Actors on Actors: Andrew Garfield and Jesse Eisenberg (AOA) - 4pm ET ✅"},
-    {"date": "Dec 09", "event": "Australian Academy of Cinema and Television Arts Awards Nominations (AACTA) ✅"},
+    {"date": "Dec 09", "event": "Australian Academy of Cinema and Television Arts Awards Nominations (AACTA) - 10am ET ✅"},
     {"date": "Dec 09", "event": "African American Film Critics Association Award Winners (AAFCA)"},
     {"date": "Dec 09", "event": "Actors on Actors: Léa Seydoux and Adèle Exarchopoulos (AOA) - 4pm ET"},
     {"date": "Dec 09", "event": "Dune: Part Three - Review Embargo Lift (REL) - 5pm ET"},
