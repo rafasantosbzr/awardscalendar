@@ -76,6 +76,7 @@ awards_data = [
     {"date": "Dec 08", "event": "Actors on Actors: Andrew Garfield and Jesse Eisenberg (AOA) - 4pm ET ✅"},
     {"date": "Dec 09", "event": "African American Film Critics Association Award Winners (AAFCA)"},
     {"date": "Dec 09", "event": "Actors on Actors: Léa Seydoux and Adèle Exarchopoulos (AOA) - 4pm ET"},
+    {"date": "Dec 09", "event": "Dune: Part Three - Review Embargo Lift (REL) - 5pm ET"},
     {"date": "Dec 10", "event": "Chicago Film Critics Association Winners (CFCA)"},
     {"date": "Dec 10", "event": "Actors on Actors: Jessica Lange and Inde Navarrette (AOA) - 4pm ET"},
     {"date": "Dec 11", "event": "Oscar Shortlist Voting Ends (AMPAS) – 8pm ET"},
