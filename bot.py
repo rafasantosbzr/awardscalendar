@@ -83,6 +83,7 @@ awards_data = [
     {"date": "Dec 10", "event": "San Francisco Bay Area Film Critics Circle Award Nominations (SFBAFCC) - 6pm ET ✅"},
     {"date": "Dec 10", "event": "Chicago Film Critics Association Winners (CFCA) - 9pm ET ✅"},
     {"date": "Dec 11", "event": "The Lumière Awards Nominations (TLA) - 5am ET ✅"},
+    {"date": "Dec 11", "event": "San Diego Film Critics Society Nominations (SDFCS) - 3pm ET ✅"},
     {"date": "Dec 11", "event": "Actors on Actors: Olivia Wilde and Sebastian Stan (AOA) - 4pm ET"},
     {"date": "Dec 11", "event": "Oscar Shortlist Voting Ends (AMPAS) – 8pm ET"},
     {"date": "Dec 12", "event": "Actors on Actors: Jaafar Jackson and John Leguizamo (AOA) - 4pm ET"},
