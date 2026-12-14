@@ -91,7 +91,7 @@ awards_data = [
     {"date": "Dec 13", "event": "Toronto Film Critics Association Winners (TFCA) - 12:00pm ET ✅"},
     {"date": "Dec 13", "event": "San Francisco Bay Area Film Critics Circle Award Winners (SFBAFCC) - 4pm ET ✅"},
     {"date": "Dec 13", "event": "Actors on Actors: Jordan Firstman and Guitarricadelafuente (AOA) - 4pm ET ✅"},
-    {"date": "Dec 13", "event": "St. Louis Film Critics Association Nominations (STLFCA)"},
+    {"date": "Dec 13", "event": "St. Louis Film Critics Association Nominations (STLFCA) - 12am ET ✅"},
     {"date": "Dec 14", "event": "Seattle Film Critics Society Winners (SFCS)"},
     {"date": "Dec 14", "event": "New York Film Critics Online Winners (NYFCO)"},
     {"date": "Dec 14", "event": "Indiana Film Journalists Association Nominations (IFJA)"},
