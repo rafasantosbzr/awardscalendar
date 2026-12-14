@@ -99,6 +99,7 @@ awards_data = [
     {"date": "Dec 14", "event": "Seattle Film Critics Society Winners (SFCS) - 12pm ET ✅"},
     {"date": "Dec 14", "event": "Las Vegas Film Critics Society Nominations (LVFCS) - 2pm ET ✅"},
     {"date": "Dec 14", "event": "Florida Film Critics Circle Nominations (FFCC) - 2pm ET ✅"},
+    {"date": "Dec 14", "event": "Southeastern Film Critics Association Winners (SEFCA) - 3pm ET ✅"},
     {"date": "Dec 14", "event": "Cinema Eye Honors Shorts Nominees (CEH)"},
     {"date": "Dec 14", "event": "Writers Guild of America Nomination Voting Begins (WGA)"},
     {"date": "Dec 14", "event": "Directors Guild of America Nomination Voting Begins (DGA)"},
