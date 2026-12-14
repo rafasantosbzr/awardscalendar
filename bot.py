@@ -404,15 +404,19 @@ async def main():
     if not token:
         raise ValueError("DISCORD_TOKEN environment variable not set")
 
-    delay = 60  # Wait 1 minute on initial 429
+    delay = 60
     while True:
         try:
-            async with bot:
-                await bot.start(token)
+            print("Connecting to Discord...", flush=True)
+            await bot.start(token)
         except discord.HTTPException as e:
             if e.status == 429:
-                print(f"Rate limited by Discord (429). Retrying in {delay}s...")
+                print(f"Rate limited by Discord (429). Retrying in {delay}s...", flush=True)
+                await bot.close()
                 await asyncio.sleep(delay)
-                delay = min(delay * 2, 900)  # Cap backoff at 15 minutes
+                delay = min(delay * 2, 900)
             else:
                 raise
+
+if __name__ == "__main__":
+    asyncio.run(main())
