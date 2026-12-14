@@ -126,7 +126,7 @@ awards_data = [
     {"date": "Dec 21", "event": "Producers Guild of America Nomination Voting Begins (PGA)"},
     {"date": "Dec 21", "event": "Phoenix Film Critics Society Winners (PFCS)"},
     {"date": "Dec 26", "event": "Minnesota Film Critics Association Winners (MFCA)"},
-    {"date": "Dec 28", "event": "12/28: Georgia Film Critics Association Winners (GAFCA)"},
+    {"date": "Dec 28", "event": "Georgia Film Critics Association Winners (GAFCA)"},
     {"date": "Dec 29", "event": "BAFTA Longlist Voting Ends – Acting Categories (BAFTA)"},
     {"date": "Dec 30", "event": "Writers Guild of America Nomination Voting Ends (WGA)"},
     {"date": "Jan 02", "event": "Golden Globe Winner Voting Ends (GG)"},
