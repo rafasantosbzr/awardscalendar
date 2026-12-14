@@ -92,13 +92,13 @@ awards_data = [
     {"date": "Dec 13", "event": "San Francisco Bay Area Film Critics Circle Award Winners (SFBAFCC) - 4pm ET ✅"},
     {"date": "Dec 13", "event": "Actors on Actors: Jordan Firstman and Guitarricadelafuente (AOA) - 4pm ET ✅"},
     {"date": "Dec 13", "event": "St. Louis Film Critics Association Nominations (STLFCA) - 11:00pm ET ✅"},
+    {"date": "Dec 14", "event": "Indiana Film Journalists Association Nominations (IFJA) - 8am ET ✅"},
     {"date": "Dec 14", "event": "Seattle Film Critics Society Winners (SFCS)"},
     {"date": "Dec 14", "event": "New York Film Critics Online Winners (NYFCO)"},
-    {"date": "Dec 14", "event": "Indiana Film Journalists Association Nominations (IFJA)"},
-    {"date": "Dec 14", "event": "Actor Award Nomination Voting Begins (ACTOR) - 4pm ET"},
-    {"date": "Dec 14", "event": "Directors Guild of America Nomination Voting Begins (DGA)"},
     {"date": "Dec 14", "event": "Cinema Eye Honors Shorts Nominees (CEH)"},
     {"date": "Dec 14", "event": "Writers Guild of America Nomination Voting Begins (WGA)"},
+    {"date": "Dec 14", "event": "Directors Guild of America Nomination Voting Begins (DGA)"},
+    {"date": "Dec 14", "event": "Actor Award Nomination Voting Begins (ACTOR) - 4pm ET"},
     {"date": "Dec 14", "event": "Actors on Actors: Pedro Pascal and Penelope Cruz (AOA) - 4pm ET"},
     {"date": "Dec 15", "event": "Oscar Shortlists (AMPAS)"},
     {"date": "Dec 15", "event": "Goya Awards Nominations (GOYA)"},
@@ -403,7 +403,16 @@ async def main():
     token = os.environ.get("DISCORD_TOKEN")
     if not token:
         raise ValueError("DISCORD_TOKEN environment variable not set")
-    await bot.start(token)
 
-if __name__ == "__main__":
-    asyncio.run(main())
+    delay = 60  # Wait 1 minute on initial 429
+    while True:
+        try:
+            async with bot:
+                await bot.start(token)
+        except discord.HTTPException as e:
+            if e.status == 429:
+                print(f"Rate limited by Discord (429). Retrying in {delay}s...")
+                await asyncio.sleep(delay)
+                delay = min(delay * 2, 900)  # Cap backoff at 15 minutes
+            else:
+                raise
