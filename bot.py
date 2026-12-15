@@ -1,5 +1,3 @@
-#test
-
 import os
 import discord
 from discord.ext import commands
@@ -113,15 +111,19 @@ awards_data = [
     {"date": "Dec 16", "event": "Society of Composers and Lyricists Nominations (SCL)"},
     {"date": "Dec 16", "event": "Satellite Award Nominations (IPA)"},
     {"date": "Dec 16", "event": "Astra Creative Film Award Winners (ASTRA)"},
-    {"date": "Dec 17", "event": "Austin Film Critics Association Winners (AFCA)"},
+    {"date": "Dec 16", "event": "Directors on Directors: Los Javis and Olivia Wilde (DOD) - 4pm ET"},
+    {"date": "Dec 17", "event": "Austin Film Critics  Winners (AFCA)"},
+    {"date": "Dec 17", "event": "Directors on Directors: Denis Villeneuve and Lance Oppenheim (DOD) - 4pm ET"},
     {"date": "Dec 18", "event": "Georgia Film Critics Association Nominations (GAFCA)"},
     {"date": "Dec 18", "event": "Costume Designers Guild Nominations (CDG)"},
     {"date": "Dec 18", "event": "London Film Critics’ Circle Nominations (LFCC)"},
     {"date": "Dec 18", "event": "Golden Globe Winner Voting Begins (GG)"},
     {"date": "Dec 18", "event": "Online Association of Female Film Critics Nominations (OAFFC)"},
+    {"date": "Dec 18", "event": "Directors on Directors: Lord & Miller and Greta Gerwig (DOD) - 4pm ET"},
     {"date": "Dec 19", "event": "Philadelphia Film Critics Circle Awards (PFCC)"},
     {"date": "Dec 19", "event": "Minnesota Film Critics Association Nominations (MFCA)"},
     {"date": "Dec 19", "event": "Phoenix Critics Circle Winners (PCC)"},
+    {"date": "Dec 19", "event": "Directors on Directors: Chris Rock and Curry Barker (DOD) - 4pm ET"},
     {"date": "Dec 21", "event": "Indiana Film Journalists Association Winners (IFJA)"},
     {"date": "Dec 21", "event": "Makeup Artists and Hair Stylists Guild Nominations (MUAHS)"},
     {"date": "Dec 21", "event": "Producers Guild of America Nomination Voting Begins (PGA)"},
