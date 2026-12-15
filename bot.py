@@ -100,6 +100,7 @@ awards_data = [
     {"date": "Dec 14", "event": "Las Vegas Film Critics Society Nominations (LVFCS) - 2pm ET ✅"},
     {"date": "Dec 14", "event": "Florida Film Critics Circle Nominations (FFCC) - 2pm ET ✅"},
     {"date": "Dec 14", "event": "Southeastern Film Critics Association Winners (SEFCA) - 3pm ET ✅"},
+    {"date": "Dec 14", "event": "San Diego Film Critics Society Winners (SDFCS) - 4pm ET ✅"},
     {"date": "Dec 14", "event": "Writers Guild of America Nomination Voting Begins (WGA) - 4pm ET ✅"},
     {"date": "Dec 14", "event": "Directors Guild of America Nomination Voting Begins (DGA) - 4pm ET ✅"},
     {"date": "Dec 14", "event": "Actor Award Nomination Voting Begins (ACTOR) - 4pm ET ✅"},
