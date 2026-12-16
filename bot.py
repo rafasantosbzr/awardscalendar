@@ -108,6 +108,7 @@ awards_data = [
     {"date": "Dec 15", "event": "Oscar Shortlists (AMPAS) - 2pm ET ✅"},
     {"date": "Dec 15", "event": "Actors on Actors: Andrew Scott and Julianne Moore (AOA) - 4pm ET ✅"},
     {"date": "Dec 16", "event": "Satellite Award Nominations (IPA) - 7am ET ✅"},
+    {"date": "Dec 16", "event": "Dallas Fort-Worth Film Critics Association Winners (DFWFCA) - 9am ET ✅"},
     {"date": "Dec 16", "event": "Casting Society of America Artios Film Nominations (CSA)"},
     {"date": "Dec 16", "event": "Society of Composers and Lyricists Nominations (SCL)"},
     {"date": "Dec 16", "event": "Astra Creative Film Award Winners (ASTRA)"},
