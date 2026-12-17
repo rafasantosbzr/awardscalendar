@@ -114,7 +114,7 @@ awards_data = [
     {"date": "Dec 16", "event": "Directors on Directors: Los Javis and Olivia Wilde (DOD) - 12pm ET ✅"},
     {"date": "Dec 16", "event": "Astra Creative Film Award Winners (ASTRA) - 10pm ET ✅"},
     {"date": "Dec 18", "event": "London Film Critics Circle Nominations (LFCC) - 7am ET ✅"},
-    {"date": "Dec 17", "event": "Austin Film Critics  Winners (AFCA)"},
+    {"date": "Dec 17", "event": "Austin Film Critics Winners (AFCA) - 11am ET  ✅"},
     {"date": "Dec 17", "event": "Phoenix Critics Circle Winners (PCC)"},
     {"date": "Dec 17", "event": "Directors on Directors: Denis Villeneuve and Lance Oppenheim (DOD) - 12pm ET"},
     {"date": "Dec 18", "event": "Georgia Film Critics Association Nominations (GAFCA)"},
