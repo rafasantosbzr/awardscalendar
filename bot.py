@@ -112,7 +112,7 @@ awards_data = [
     {"date": "Dec 16", "event": "Society of Composers and Lyricists Nominations (SCL) - 12pm ET ✅"},
     {"date": "Dec 16", "event": "Casting Society of America Artios Film Nominations (CSA) - 12pm ET ✅"},
     {"date": "Dec 16", "event": "Directors on Directors: Los Javis and Olivia Wilde (DOD) - 12pm ET ✅"},
-    {"date": "Dec 16", "event": "Astra Creative Film Award Winners (ASTRA)"},
+    {"date": "Dec 16", "event": "Astra Creative Film Award Winners (ASTRA) - 10pm ET ✅"},
     {"date": "Dec 17", "event": "Austin Film Critics  Winners (AFCA)"},
     {"date": "Dec 17", "event": "Phoenix Critics Circle Winners (PCC)"},
     {"date": "Dec 17", "event": "Directors on Directors: Denis Villeneuve and Lance Oppenheim (DOD) - 12pm ET"},
