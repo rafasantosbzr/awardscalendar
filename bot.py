@@ -209,6 +209,7 @@ awards_data = [
     {"date": "Feb 09", "event": "American Cinematheque Award Tribute to Robert Pattinson (ACA)"},
     {"date": "Feb 13", "event": "Writers Guild of America Winners (WGA)"},
     {"date": "Feb 14", "event": "Satellite Award Winners (IPA)"},
+    {"date": "Feb 15", "event": "Black Reel Awards Winners (BRA)"},
     {"date": "Feb 16", "event": "BAFTA Winner Voting Ends (BAFTA)"},
     {"date": "Feb 16", "event": "Oscar Nominees Luncheon (AMPAS)"},
     {"date": "Feb 16", "event": "Casting Society of America Artios Film Nominations (CSA)"},
