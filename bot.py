@@ -135,7 +135,7 @@ awards_data = [
     {"date": "Dec 21", "event": "Makeup Artists and Hair Stylists Guild Nominations (MUAHS)"},
     {"date": "Dec 21", "event": "Producers Guild of America Nomination Voting Begins (PGA)"},
     {"date": "Dec 21", "event": "Phoenix Film Critics Society Winners (PFCS)"},
-    {"date": "Dec 21", "event": "Pandora International Film Critics Winmners (PIFC)"},
+    {"date": "Dec 21", "event": "Pandora International Film Critics Winners (PIFC)"},
     {"date": "Dec 26", "event": "Minnesota Film Critics Association Winners (MFCA)"},
     {"date": "Dec 28", "event": "Georgia Film Critics Association Winners (GAFCA)"},
     {"date": "Dec 29", "event": "BAFTA Longlist Voting Ends – Acting Categories (BAFTA)"},
