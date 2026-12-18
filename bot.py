@@ -129,7 +129,6 @@ awards_data = [
     {"date": "Dec 18", "event": "Golden Globe Winner Voting Begins (GG)"},
     {"date": "Dec 19", "event": "Philadelphia Film Critics Circle Awards (PFCC)"},
     {"date": "Dec 19", "event": "Minnesota Film Critics Association Nominations (MFCA)"},
-    {"date": "Dec 19", "event": "Phoenix Critics Circle Winners (PCC)"},
     {"date": "Dec 19", "event": "Directors on Directors: Chris Rock and Curry Barker (DOD) - 12pm ET"},
     {"date": "Dec 21", "event": "Indiana Film Journalists Association Winners (IFJA)"},
     {"date": "Dec 21", "event": "Makeup Artists and Hair Stylists Guild Nominations (MUAHS)"},
