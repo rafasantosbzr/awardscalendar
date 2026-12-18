@@ -124,7 +124,7 @@ awards_data = [
     {"date": "Dec 18", "event": "Women Film Critics Circle Winners (WFCC) - 11am ET ✅"},
     {"date": "Dec 18", "event": "Directors on Directors: Lord & Miller and Greta Gerwig (DOD) - 11am ET ✅"},
     {"date": "Dec 18", "event": "Georgia Film Critics Association Nominations (GAFCA) 11:30am ET ✅"},
-    {"date": "Dec 18", "event": "Florida Film Critics Circle Winners (FFCC)"},
+    {"date": "Dec 18", "event": "Florida Film Critics Circle Winners (FFCC) - 11:30am ET ✅"},
     {"date": "Dec 18", "event": "Las Vegas Film Critics Society Winners (LVFCS)"},
     {"date": "Dec 18", "event": "Golden Globe Winner Voting Begins (GG)"},
     {"date": "Dec 19", "event": "Philadelphia Film Critics Circle Awards (PFCC)"},
