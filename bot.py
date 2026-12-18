@@ -122,7 +122,7 @@ awards_data = [
     {"date": "Dec 18", "event": "Costume Designers Guild Nominations (CDG) - 9am ET ✅"},
     {"date": "Dec 18", "event": "Women Film Critics Circle Winners (WFCC) - 11am ET ✅"},
     {"date": "Dec 18", "event": "Directors on Directors: Lord & Miller and Greta Gerwig (DOD) - 11am ET ✅"},
-    {"date": "Dec 18", "event": "Georgia Film Critics Association Nominations (GAFCA)"},
+    {"date": "Dec 18", "event": "Georgia Film Critics Association Nominations (GAFCA) 11:30am ET ✅"},
     {"date": "Dec 18", "event": "Florida Film Critics Circle Winners (FFCC)"},
     {"date": "Dec 18", "event": "Las Vegas Film Critics Society Winners (LVFCS)"},
     {"date": "Dec 18", "event": "Online Association of Female Film Critics Nominations (OAFFC)"},
