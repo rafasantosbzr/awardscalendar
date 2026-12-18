@@ -120,6 +120,7 @@ awards_data = [
     {"date": "Dec 17", "event": "Phoenix Critics Circle Winners (PCC) - 8pm ET ✅"},
     {"date": "Dec 18", "event": "Dublin Film Critics Circle Winners (DFCC) - 7am ET ✅"},
     {"date": "Dec 18", "event": "Costume Designers Guild Nominations (CDG) - 9am ET ✅"},
+    {"date": "Dec 18", "event": "Women Film Critics Circle Winners (WFCC) - 11am ET ✅"},
     {"date": "Dec 18", "event": "Georgia Film Critics Association Nominations (GAFCA)"},
     {"date": "Dec 18", "event": "Florida Film Critics Circle Winners (FFCC)"},
     {"date": "Dec 18", "event": "Las Vegas Film Critics Society Winners (LVFCS)"},
