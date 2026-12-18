@@ -117,7 +117,7 @@ awards_data = [
     {"date": "Dec 17", "event": "London Film Critics Circle Nominations (LFCC) - 7am ET ✅"},
     {"date": "Dec 17", "event": "Austin Film Critics Winners (AFCA) - 11am ET  ✅"},
     {"date": "Dec 17", "event": "Directors on Directors: Denis Villeneuve and Lance Oppenheim (DOD) - 12pm ET ✅"},
-    {"date": "Dec 17", "event": "Phoenix Critics Circle Winners (PCC) - 8pm ET"},
+    {"date": "Dec 17", "event": "Phoenix Critics Circle Winners (PCC) - 8pm ET ✅"},
     {"date": "Dec 18", "event": "Georgia Film Critics Association Nominations (GAFCA)"},
     {"date": "Dec 18", "event": "Costume Designers Guild Nominations (CDG)"},
     {"date": "Dec 18", "event": "Golden Globe Winner Voting Begins (GG)"},
