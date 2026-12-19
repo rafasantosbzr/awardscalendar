@@ -132,7 +132,7 @@ awards_data = [
     {"date": "Dec 19", "event": "Minnesota Film Critics Association Nominations (MFCA) 11am ET ✅"},
     {"date": "Dec 19", "event": "Directors on Directors: Chris Rock and Curry Barker (DOD) - 11am ET ✅"},
     {"date": "Dec 19", "event": "Boston Online Film Critics Association Winners (BOFCA) - 1pm ET ✅"},
-    {"date": "Dec 19", "event": "Philadelphia Film Critics Circle Awards (PFCC)"},
+    {"date": "Dec 19", "event": "Philadelphia Film Critics Circle Awards (PFCC) - 4pm ET ✅"},
     {"date": "Dec 21", "event": "Indiana Film Journalists Association Winners (IFJA)"},
     {"date": "Dec 21", "event": "Makeup Artists and Hair Stylists Guild Nominations (MUAHS)"},
     {"date": "Dec 21", "event": "Producers Guild of America Nomination Voting Begins (PGA)"},
