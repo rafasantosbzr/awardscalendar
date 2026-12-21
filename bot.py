@@ -135,7 +135,7 @@ awards_data = [
     {"date": "Dec 19", "event": "Philadelphia Film Critics Circle Awards (PFCC) - 4pm ET ✅"},
     {"date": "Dec 20", "event": "St. Louis Film Critics Association Winners (STLFCA) - 10am ET ✅"},
     {"date": "Dec 21", "event": "Producers Guild of America Nomination Voting Begins (PGA) ✅"},
-    {"date": "Dec 21", "event": "Indiana Film Journalists Association Winners (IFJA)"},
+    {"date": "Dec 21", "event": "Indiana Film Journalists Association Winners (IFJA) - 8am ET"},
     {"date": "Dec 21", "event": "Makeup Artists and Hair Stylists Guild Nominations (MUAHS)"},
     {"date": "Dec 21", "event": "Phoenix Film Critics Society Winners (PFCS)"},
     {"date": "Dec 21", "event": "Pandora International Film Critics Winners (PIFC)"},
