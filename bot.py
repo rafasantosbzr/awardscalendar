@@ -138,7 +138,7 @@ awards_data = [
     {"date": "Dec 21", "event": "Indiana Film Journalists Association Winners (IFJA) - 8am ET ✅"},
     {"date": "Dec 21", "event": "Phoenix Film Critics Society Winners (PFCS) - 8am ET ✅"},
     {"date": "Dec 21", "event": "Makeup Artists and Hair Stylists Guild Nominations (MUAHS) - 9am ET ✅"},
-    {"date": "Dec 18", "event": "Online Association of Female Film Critics Winners (OAFFC) - 6pm ET ✅"},
+    {"date": "Dec 21", "event": "Online Association of Female Film Critics Winners (OAFFC) - 6pm ET ✅"},
     {"date": "Dec 21", "event": "Pandora International Film Critics Winners (PIFC)"},
     {"date": "Dec 26", "event": "Minnesota Film Critics Association Winners (MFCA)"},
     {"date": "Dec 28", "event": "Georgia Film Critics Association Winners (GAFCA)"},
