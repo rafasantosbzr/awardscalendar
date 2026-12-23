@@ -142,6 +142,7 @@ awards_data = [
     {"date": "Dec 21", "event": "Online Association of Female Film Critics Winners (OAFFC) - 6pm ET ✅"},
     {"date": "Dec 22", "event": "Black Film Critics Circle Winners (BFCC) - 12pm ET ✅"},
     {"date": "Dec 22", "event": "New Mexico Film Critics Winners (NMFC) - 5pm ET ✅"},
+    {"date": "Dec 23", "event": "New Jersey Film Critics Circle Nominees (NJFCC) - 10am ET"},
     {"date": "Dec 26", "event": "Minnesota Film Critics Association Winners (MFCA)"},
     {"date": "Dec 28", "event": "Georgia Film Critics Association Winners (GAFCA)"},
     {"date": "Dec 29", "event": "BAFTA Longlist Voting Ends – Acting Categories (BAFTA)"},
