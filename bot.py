@@ -147,6 +147,7 @@ awards_data = [
     {"date": "Dec 28", "event": "Georgia Film Critics Association Winners (GAFCA)"},
     {"date": "Dec 29", "event": "BAFTA Longlist Voting Ends – Acting Categories (BAFTA)"},
     {"date": "Dec 30", "event": "Writers Guild of America Nomination Voting Ends (WGA)"},
+    {"date": "Dec 31", "event": "New Jersey Film Critics Circle Winners (NJFCC)"},
     {"date": "Jan 02", "event": "Golden Globe Winner Voting Ends (GG)"},
     {"date": "Jan 02", "event": "National Society of Film Critics Awards (NSFC)"},
     {"date": "Jan 03", "event": "Critics Choice Award Winners (CCA)"},
