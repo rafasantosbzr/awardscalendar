@@ -145,7 +145,7 @@ awards_data = [
     {"date": "Dec 23", "event": "New Jersey Film Critics Circle Nominees (NJFCC) - 10am ET ✅"},
     {"date": "Dec 23", "event": "Greater Western New York Film Critics Association Nominations (GWNYFCA) - 1pm ET ✅"},
     {"date": "Dec 26", "event": "Minnesota Film Critics Association Winners (MNFCA) - 1pm ET ✅"},
-    {"date": "Dec 28", "event": "Georgia Film Critics Association Winners (GAFCA)"},
+    {"date": "Dec 28", "event": "Georgia Film Critics Association Winners (GAFCA) - 7am ET"},
     {"date": "Dec 29", "event": "BAFTA Longlist Voting Ends – Acting Categories (BAFTA)"},
     {"date": "Dec 30", "event": "Writers Guild of America Nomination Voting Ends (WGA)"},
     {"date": "Dec 31", "event": "New Jersey Film Critics Circle Winners (NJFCC)"},
