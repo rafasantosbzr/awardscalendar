@@ -148,7 +148,7 @@ awards_data = [
     {"date": "Dec 28", "event": "Georgia Film Critics Association Winners (GAFCA) - 7am ET ✅"},
     {"date": "Dec 29", "event": "BAFTA Longlist Voting Ends – Acting Categories (BAFTA) ✅"},
     {"date": "Dec 29", "event": "North Texas Film Critics Association Winners (NTFCA) - 10am ET ✅"},
-    {"date": "Dec 29", "event": "Black Movie Hall Of Fame Award Winners (BMHOF) - 12pm ET ✅"},
+    {"date": "Dec 29", "event": "Black Movie Hall of Fame Award Winners (BMHOF) - 12pm ET ✅"},
     {"date": "Dec 29", "event": "Astra Film Awards Honorees (ASTRA) - 1pm ET ✅"},
     {"date": "Dec 30", "event": "Portland Critics Association Nominations (PCA)"},
     {"date": "Dec 30", "event": "Writers Guild of America Nomination Voting Ends (WGA)"},
