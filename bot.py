@@ -156,7 +156,7 @@ awards_data = [
     {"date": "Dec 31", "event": "New Jersey Film Critics Circle Winners (NJFCC)"},
     {"date": "Jan 02", "event": "Golden Globe Winner Voting Ends (GG)"},
     {"date": "Jan 03", "event": "National Society of Film Critics Awards (NSFC)"},
-    {"date": "Jan 03", "event": "Critics Choice Award Winners (CCA)"},
+    {"date": "Jan 03", "event": "Critics Choice Award Winners (CCA) - 7pm ET"},
     {"date": "Jan 03", "event": "Actor Award Nomination Voting Ends (ACTOR) - 8pm ET"},
     {"date": "Jan 04", "event": "Set Decorators Society of America Nominations (SDSA)"},
     {"date": "Jan 04", "event": "Chicago Indie Critics Windie Award Nominations (CIC)"},
