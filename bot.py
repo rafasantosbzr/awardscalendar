@@ -153,7 +153,7 @@ awards_data = [
     {"date": "Dec 30", "event": "Writers Guild of America Nomination Voting Ends (WGA) ✅"},
     {"date": "Dec 30", "event": "UK Film Critics Association Winners (UKFCA) - 11:30am ET ✅"},
     {"date": "Dec 30", "event": "Portland Critics Association Nominations (PCA) - 7pm ET ✅"},
-    {"date": "Dec 31", "event": "New Jersey Film Critics Circle Winners (NJFCC) - 10am ET"},
+    {"date": "Dec 31", "event": "New Jersey Film Critics Circle Winners (NJFCC) - 10am ET ✅"},
     {"date": "Dec 31", "event": "Oklahoma Film Critics Circle Winners (OFCC) - 11am ET ✅"},
     {"date": "Jan 02", "event": "Golden Globe Winner Voting Ends (GG)"},
     {"date": "Jan 03", "event": "National Society of Film Critics Awards (NSFC)"},
