@@ -307,10 +307,8 @@ def get_today_in_tz(tz_input: str) -> tuple[datetime.date, str]:
 
     return now.date(), display_tz
 
-def get_event_date(date_str: str, reference_today: datetime.date) -> datetime.date:
-    temp_date = datetime.datetime.strptime(date_str, "%b %d")
-    year = reference_today.year + 1 if temp_date.month < 11 else reference_today.year
-    return datetime.date(year, temp_date.month, temp_date.day)
+def get_event_date(date_str: str) -> datetime.date:
+    return datetime.datetime.strptime(date_str, "%Y %b %d").date()
 
 async def send_chunked(ctx, chunks: list[str], header: str = "", sep: str = "\n", limit: int = 1990):
     """Sends joined chunks in one or more messages while staying under Discord's length limit."""
