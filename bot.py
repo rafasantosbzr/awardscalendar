@@ -157,7 +157,7 @@ awards_data = [
     {"date": "2026 Dec 31", "event": "New Jersey Film Critics Circle Winners (NJFCC) - 10am ET ✅"},
     {"date": "2026 Dec 31", "event": "Oklahoma Film Critics Circle Winners (OFCC) - 11am ET ✅"},
     {"date": "2026 Dec 31", "event": "Central California Critics Association Winners (CCCA) - 3pm ET ✅"},
-    {"date": "2027 Jan 02", "event": "Golden Globe Winner Voting Ends (GG)"},
+    {"date": "2027 Jan 02", "event": "Golden Globe Winner Voting Ends (GG) ✅"},
     {"date": "2027 Jan 02", "event": "National Society of Film Critics Awards (NSFC)", "bold": True},
     {"date": "2027 Jan 03", "event": "Critics Choice Award Winners (CCA) - 7pm ET", "bold": True},
     {"date": "2027 Jan 03", "event": "Actor Award Nomination Voting Ends (ACTOR) - 8pm ET"},
